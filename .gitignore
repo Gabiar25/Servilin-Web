@@ -1,0 +1,11 @@
+# Credenciales FTP — nunca subir al repositorio
+.vscode/sftp.json
+
+# Claude y herramientas internas
+.claude/
+.impeccable/
+PRODUCT.md
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
